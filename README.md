@@ -56,6 +56,8 @@ Catatan: kunci privat dan kunci AES dibuat baru setiap notebook dijalankan, sehi
 | `kunci_publik_Kelompok_9.pem` | Kunci publik Ed25519 kelompok, untuk memverifikasi tanda tangan di notebook |
 | `kunci_publik_openpgp_Kelompok_9.asc` | Kunci publik OpenPGP kelompok, untuk memverifikasi tanda tangan pada laporan yang dikirim lewat email |
 
+Catatan : Fingerprint OpenPGP : 6BB2 064A 20F4 6F2C 61B9 F9AD E8E6 6F12 840E 6463
+
 **Kunci privat tidak diunggah ke repositori ini.** File `.gitignore` memuat `kunci_privat.pem` dan `*.enc`.
 
 ## Hasil pengujian skenario serangan
